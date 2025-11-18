@@ -1,0 +1,101 @@
+Otwarto wątek. Jedna nieprzeczytana wiadomość. Przejdź do treści Korzystanie z
+usługi Gmail z czytnikami ekranu 5 z 37 ss Odebrane Szymon Kaput
+<szymonkaput123@gmail.com>
+  Załączniki 13:35 (6 godzin temu) do mnie ss Kind regards Załączniki: 3 •
+  Przeskanowane przez Gmaila
+  <!DOCTYPE html>
+  <html lang="de">
+    <head>
+      <meta charset="UTF-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <title>Audi App - Fahrzeugzähler</title>
+      <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+      <div class="container">
+        <header>
+          <h1>Audi App</h1>
+          <p class="subtitle">Produktionszeit-Rechner</p>
+        </header>
+
+        <main>
+          <div class="calculator-card">
+            <div class="input-group">
+              <label for="carNumber">
+                <span class="label-text">Fahrzeugnummer am Band</span>
+                <span class="label-range">(1-999)</span>
+              </label>
+              <input
+                type="number"
+                id="carNumber"
+                min="1"
+                max="999"
+                placeholder="z.B. 50"
+                required
+              />
+            </div>
+
+            <div class="input-group">
+              <label for="cartNumber">
+                <span class="label-text">Produkttakt-Nummer (am Wagen)</span>
+                <span class="label-range">(1-999)</span>
+              </label>
+              <input
+                type="number"
+                id="cartNumber"
+                min="1"
+                max="999"
+                placeholder="z.B. 150"
+                required
+              />
+            </div>
+
+            <div class="input-group">
+              <label for="time">
+                <span class="label-text">Zeit (Minuten.Sekunden)</span>
+                <span class="label-range">z.B. 1.3 = 1min 30sek</span>
+              </label>
+              <input
+                type="text"
+                id="time"
+                placeholder="z.B. 1.3"
+                pattern="[0-9]+\.?[0-9]*"
+                required
+              />
+            </div>
+
+            <button class="calculate-btn" onclick="calculate()">
+              Zeit bis zum Ende berechnen
+            </button>
+
+            <div class="result-container" id="resultContainer">
+              <div class="result-label">Ende der Produktion:</div>
+              <div class="result-value" id="resultValue">-</div>
+              <div class="result-details" id="resultDetails"></div>
+            </div>
+          </div>
+
+          <div class="history-card">
+            <div class="history-header">
+              <h2>Berechnungshistorie</h2>
+              <button class="clear-btn" onclick="clearHistory()">
+                Löschen
+              </button>
+            </div>
+            <div class="history-list" id="historyList">
+              <p class="empty-history">Keine Historie</p>
+            </div>
+          </div>
+        </main>
+
+        <footer>
+          <p>© 2025 Audi App - Fahrzeugzählsystem</p>
+          <p class="author">Programmiert von Kaput Szymon</p>
+        </footer>
+      </div>
+
+      <script src="script.js"></script>
+    </body>
+  </html>
+  index.html Wyświetlanie script.txt.</szymonkaput123@gmail.com
+>
